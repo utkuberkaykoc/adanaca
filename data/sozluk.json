@@ -1,0 +1,1206 @@
+[
+  {
+    "slug": "abo",
+    "kelime": "Abo",
+    "turkce": "Hayret ifadesi",
+    "cumle": "Abo! Ne olmuş buraya böyle?",
+    "ses": "/audio/abo.mp3"
+  },
+  {
+    "slug": "allos",
+    "kelime": "Allöş",
+    "turkce": "Şaşırma nidası",
+    "cumle": "Allöş! Bu da nereden çıktı?",
+    "ses": "/audio/allos.mp3"
+  },
+  {
+    "slug": "anarya",
+    "kelime": "Anarya",
+    "turkce": "Geri vites, geri gitmek (Fransızca 'en arrière'den gelir)",
+    "cumle": "Arabayı anaryaya al da park edelim.",
+    "ses": "/audio/anarya.mp3"
+  },
+  {
+    "slug": "antin",
+    "kelime": "Antin",
+    "turkce": "Afyon çeken",
+    "cumle": "O antin adamla konuşma.",
+    "ses": "/audio/antin.mp3"
+  },
+  {
+    "slug": "araya-gitmek",
+    "kelime": "Araya gitmek",
+    "turkce": "Ziyan olmak, boşa gitmek, değeri bilinmemek",
+    "cumle": "Bunca emek araya gitti.",
+    "ses": "/audio/araya-gitmek.mp3"
+  },
+  {
+    "slug": "asortmen",
+    "kelime": "Aşortmen",
+    "turkce": "Eşofman",
+    "cumle": "Aşortmanı giy de maça gidek.",
+    "ses": "/audio/asortmen.mp3"
+  },
+  {
+    "slug": "avel",
+    "kelime": "Avel",
+    "turkce": "Aptal, saf (aval aval bakmaktan gelir)",
+    "cumle": "Avel avel bakıp durma, iş yap biraz!",
+    "ses": "/audio/avel.mp3"
+  },
+  {
+    "slug": "banadura",
+    "kelime": "Banadura",
+    "turkce": "Domates",
+    "cumle": "Salataya iki banadura doğra.",
+    "ses": "/audio/banadura.mp3"
+  },
+  {
+    "slug": "baldircan",
+    "kelime": "Baldırcan",
+    "turkce": "Patlıcan",
+    "cumle": "Baldırcanı közde pişir.",
+    "ses": "/audio/baldircan.mp3"
+  },
+  {
+    "slug": "barnak",
+    "kelime": "Barnak",
+    "turkce": "Parmak",
+    "cumle": "Barnağımı kapıya sıkıştırdım.",
+    "ses": "/audio/barnak.mp3"
+  },
+  {
+    "slug": "bayaktan",
+    "kelime": "Bayaktan",
+    "turkce": "Az önce",
+    "cumle": "Bayaktan buradan geçti.",
+    "ses": "/audio/bayaktan.mp3"
+  },
+  {
+    "slug": "belik",
+    "kelime": "Belik",
+    "turkce": "İki yandan örgü",
+    "cumle": "Saçını belik yapmış.",
+    "ses": "/audio/belik.mp3"
+  },
+  {
+    "slug": "bici-bici",
+    "kelime": "Bici bici",
+    "turkce": "Buz, nişasta ve şekerle yapılan geleneksel tatlı",
+    "cumle": "Sıcakta bir bici bici iyi gider.",
+    "ses": "/audio/bici-bici.mp3"
+  },
+  {
+    "slug": "bici-bici-banyo",
+    "kelime": "Bıcı bıcı",
+    "turkce": "Banyo yapmak (çocuk dili)",
+    "cumle": "Hadi bıcı bıcı yapalım.",
+    "ses": "/audio/bici-bici-banyo.mp3"
+  },
+  {
+    "slug": "bider",
+    "kelime": "Bider",
+    "turkce": "Tohum",
+    "cumle": "Biderleri tarlaya ektik.",
+    "ses": "/audio/bider.mp3"
+  },
+  {
+    "slug": "bocit",
+    "kelime": "Bocit",
+    "turkce": "Bakır sürahi (sonradan alüminyuma döndü)",
+    "cumle": "Su dolu bociti masaya koy.",
+    "ses": "/audio/bocit.mp3"
+  },
+  {
+    "slug": "bocuk",
+    "kelime": "Böcük",
+    "turkce": "Küçük böcek",
+    "cumle": "Böcük girmiş yemeğin içine.",
+    "ses": "/audio/bocuk.mp3"
+  },
+  {
+    "slug": "bos-boscu",
+    "kelime": "Boş boşçu",
+    "turkce": "Eski Amerikan eşyaları satan",
+    "cumle": "Boş boşçudan eski radyo aldık.",
+    "ses": "/audio/bos-boscu.mp3"
+  },
+  {
+    "slug": "bogu",
+    "kelime": "Bögü",
+    "turkce": "Zehirli örümcek",
+    "cumle": "Bögü görmüş gibi kaçtı.",
+    "ses": "/audio/bogu.mp3"
+  },
+  {
+    "slug": "cardin",
+    "kelime": "Cardın",
+    "turkce": "Büyük fare",
+    "cumle": "Cardın girmiş ambara.",
+    "ses": "/audio/cardin.mp3"
+  },
+  {
+    "slug": "carcur",
+    "kelime": "Carcur",
+    "turkce": "Şarjör",
+    "cumle": "Carcuru doldurmuş gelmiş.",
+    "ses": "/audio/carcur.mp3"
+  },
+  {
+    "slug": "cere",
+    "kelime": "Cere",
+    "turkce": "Kulplu testi",
+    "cumle": "Cereyi çeşmeden doldur.",
+    "ses": "/audio/cere.mp3"
+  },
+  {
+    "slug": "cibiliyet",
+    "kelime": "Cibiliyet",
+    "turkce": "Geçmiş, soy",
+    "cumle": "Cibiliyetsiz adam, nereden geldiği belli değil.",
+    "ses": "/audio/cibiliyet.mp3"
+  },
+  {
+    "slug": "cibindirik",
+    "kelime": "Cibindirik",
+    "turkce": "Cibinlik",
+    "cumle": "Cibindiriği as da sivrisinek girmesin.",
+    "ses": "/audio/cibindirik.mp3"
+  },
+  {
+    "slug": "cibinlik",
+    "kelime": "Cibinlik",
+    "turkce": "Tülden oda",
+    "cumle": "Cibinliği kur da rahat uyuyalım.",
+    "ses": "/audio/cibinlik.mp3"
+  },
+  {
+    "slug": "cillop",
+    "kelime": "Cillop",
+    "turkce": "Pırıl pırıl",
+    "cumle": "Cillop gibi temizlemiş evi.",
+    "ses": "/audio/cillop.mp3"
+  },
+  {
+    "slug": "cinbit",
+    "kelime": "Cinbit",
+    "turkce": "Cingöz, cin gibi",
+    "cumle": "Ne cinbit çocuk bu böyle!",
+    "ses": "/audio/cinbit.mp3"
+  },
+  {
+    "slug": "cinik",
+    "kelime": "Cinik",
+    "turkce": "Ufak",
+    "cumle": "Cinik cinik parçalara bölmüş.",
+    "ses": "/audio/cinik.mp3"
+  },
+  {
+    "slug": "cilk",
+    "kelime": "Cılk",
+    "turkce": "Çürük, bozulmuş (özellikle yumurta için)",
+    "cumle": "Bu yumurtalar cılk çıktı.",
+    "ses": "/audio/cilk.mp3"
+  },
+  {
+    "slug": "circir",
+    "kelime": "Cırcır",
+    "turkce": "Fermuar",
+    "cumle": "Pantolonun cırcırı bozulmuş.",
+    "ses": "/audio/circir.mp3"
+  },
+  {
+    "slug": "cincik",
+    "kelime": "Cıncık",
+    "turkce": "Cam ve cam eşya",
+    "cumle": "Cıncık gibi parlıyor her yer.",
+    "ses": "/audio/cincik.mp3"
+  },
+  {
+    "slug": "cirlazmak",
+    "kelime": "Cırlazmak",
+    "turkce": "Mızıkçılık yapmak",
+    "cumle": "Oyunda cırlazmaya başladı.",
+    "ses": "/audio/cirlazmak.mp3"
+  },
+  {
+    "slug": "cirrik",
+    "kelime": "Cırrık",
+    "turkce": "Boş boğaz, ağustos böceği",
+    "cumle": "Cırrık gibi konuşup duruyor.",
+    "ses": "/audio/cirrik.mp3"
+  },
+  {
+    "slug": "culuk",
+    "kelime": "Cülük",
+    "turkce": "Civciv, kanatlı hayvan yavrusu",
+    "cumle": "Cülükler bahçede dolaşıyor.",
+    "ses": "/audio/culuk.mp3"
+  },
+  {
+    "slug": "comce",
+    "kelime": "Çömçe",
+    "turkce": "Kepçe",
+    "cumle": "Çorbayı çömçeyle karıştır.",
+    "ses": "/audio/comce.mp3"
+  },
+  {
+    "slug": "comac",
+    "kelime": "Çomaç",
+    "turkce": "Dürüm",
+    "cumle": "İki çomaç yaptır da gidelim.",
+    "ses": "/audio/comac.mp3"
+  },
+  {
+    "slug": "cagirdak",
+    "kelime": "Çağırdak",
+    "turkce": "Çekirdek",
+    "cumle": "Çağırdak çitleyip oturuyorlar.",
+    "ses": "/audio/cagirdak.mp3"
+  },
+  {
+    "slug": "cencere",
+    "kelime": "Çencere",
+    "turkce": "Tencere",
+    "cumle": "Çencereyi ocağa koy.",
+    "ses": "/audio/cencere.mp3"
+  },
+  {
+    "slug": "dagnemek",
+    "kelime": "Dağnemek",
+    "turkce": "Etrafı kolaçan etmek",
+    "cumle": "Biraz dağneyim de neler oluyor göreyim.",
+    "ses": "/audio/dagnemek.mp3"
+  },
+  {
+    "slug": "dakka",
+    "kelime": "Dakka",
+    "turkce": "Eldeki en kıymetli bilye",
+    "cumle": "Dakkamı kaybettim diye ağlıyor.",
+    "ses": "/audio/dakka.mp3"
+  },
+  {
+    "slug": "daraba",
+    "kelime": "Daraba",
+    "turkce": "Kepenk",
+    "cumle": "Dükkanın darabasını indir.",
+    "ses": "/audio/daraba.mp3"
+  },
+  {
+    "slug": "dari",
+    "kelime": "Darı",
+    "turkce": "Mısır",
+    "cumle": "Darıları kurutmaya serdik.",
+    "ses": "/audio/dari.mp3"
+  },
+  {
+    "slug": "davsan",
+    "kelime": "Davşan",
+    "turkce": "Tavşan",
+    "cumle": "Davşan gibi kaçıp gitti.",
+    "ses": "/audio/davsan.mp3"
+  },
+  {
+    "slug": "deel-mi",
+    "kelime": "Deel mi",
+    "turkce": "Değil mi",
+    "cumle": "Söyledim deel mi sana?",
+    "ses": "/audio/deel-mi.mp3"
+  },
+  {
+    "slug": "demikten",
+    "kelime": "Demikten",
+    "turkce": "Biraz önce",
+    "cumle": "Demikten buradan geçti.",
+    "ses": "/audio/demikten.mp3"
+  },
+  {
+    "slug": "dene",
+    "kelime": "Dene",
+    "turkce": "Tane",
+    "cumle": "İki dene ekmek al gel.",
+    "ses": "/audio/dene.mp3"
+  },
+  {
+    "slug": "devrisi-gun",
+    "kelime": "Devrisi gün",
+    "turkce": "Sonraki gün, ertesi gün",
+    "cumle": "Devrisi gün erkenden geldiler.",
+    "ses": "/audio/devrisi-gun.mp3"
+  },
+  {
+    "slug": "deyha",
+    "kelime": "Deyha",
+    "turkce": "İşte orada",
+    "cumle": "Deyha, şu köşede duruyor.",
+    "ses": "/audio/deyha.mp3"
+  },
+  {
+    "slug": "dezze",
+    "kelime": "Dezze",
+    "turkce": "Teyze",
+    "cumle": "Dezze, bize de gel.",
+    "ses": "/audio/dezze.mp3"
+  },
+  {
+    "slug": "dinelmek",
+    "kelime": "Dinelmek",
+    "turkce": "Ayakta durmak",
+    "cumle": "İki saattir burada dineliyorum.",
+    "ses": "/audio/dinelmek.mp3"
+  },
+  {
+    "slug": "dad",
+    "kelime": "Dad",
+    "turkce": "Lezzet",
+    "cumle": "Yemeğin dadı güzelmiş.",
+    "ses": "/audio/dad.mp3"
+  },
+  {
+    "slug": "dandik",
+    "kelime": "Dandik",
+    "turkce": "İşe yaramaz",
+    "cumle": "Dandik bir saat almış.",
+    "ses": "/audio/dandik.mp3"
+  },
+  {
+    "slug": "dos",
+    "kelime": "Döş",
+    "turkce": "Göğüs",
+    "cumle": "Döşünü kapa da üşütme.",
+    "ses": "/audio/dos.mp3"
+  },
+  {
+    "slug": "dulda",
+    "kelime": "Dulda",
+    "turkce": "Sığınak, kuytu yer",
+    "cumle": "Yağmurdan duldaya kaçtık.",
+    "ses": "/audio/dulda.mp3"
+  },
+  {
+    "slug": "eftik",
+    "kelime": "Eftik",
+    "turkce": "Atıştırmalık yiyecek",
+    "cumle": "Biraz eftik alıp gelelim.",
+    "ses": "/audio/eftik.mp3"
+  },
+  {
+    "slug": "eke",
+    "kelime": "Eke",
+    "turkce": "Güçlü erkek, kibirli, ukala",
+    "cumle": "Eke gibi dolanıp duruyor.",
+    "ses": "/audio/eke.mp3"
+  },
+  {
+    "slug": "ekerbicher",
+    "kelime": "Ekerbiçer",
+    "turkce": "John Deere (traktör markası)",
+    "cumle": "Ekerbiçerle tarlayı sürdük.",
+    "ses": "/audio/ekerbicher.mp3"
+  },
+  {
+    "slug": "elikmek",
+    "kelime": "Elikmek",
+    "turkce": "Utanmak, çekinmek",
+    "cumle": "Elikmeyin, buyurun yiyin.",
+    "ses": "/audio/elikmek.mp3"
+  },
+  {
+    "slug": "enik",
+    "kelime": "Enik",
+    "turkce": "Köpek yavrusu",
+    "cumle": "Enik yine peşimize takıldı.",
+    "ses": "/audio/enik.mp3"
+  },
+  {
+    "slug": "enegim-enek",
+    "kelime": "Eneğim enek",
+    "turkce": "Ne kar ne zarar",
+    "cumle": "Bu iş eneğim enek oldu.",
+    "ses": "/audio/enegim-enek.mp3"
+  },
+  {
+    "slug": "epmek",
+    "kelime": "Epmek",
+    "turkce": "Ekmek",
+    "cumle": "Taze epmek almış.",
+    "ses": "/audio/epmek.mp3"
+  },
+  {
+    "slug": "essah",
+    "kelime": "Essah",
+    "turkce": "Sahi, gerçek",
+    "cumle": "Essah mı söylüyorsun?",
+    "ses": "/audio/essah.mp3"
+  },
+  {
+    "slug": "eskere",
+    "kelime": "Eşkere",
+    "turkce": "Boş konuşmak",
+    "cumle": "Eşkere yapıp durma.",
+    "ses": "/audio/eskere.mp3"
+  },
+  {
+    "slug": "esvap",
+    "kelime": "Esvap",
+    "turkce": "Çamaşır",
+    "cumle": "Esvapları ipe astım.",
+    "ses": "/audio/esvap.mp3"
+  },
+  {
+    "slug": "esgi",
+    "kelime": "Eşgi",
+    "turkce": "Ekşi",
+    "cumle": "Bu yoğurt eşgi olmuş.",
+    "ses": "/audio/esgi.mp3"
+  },
+  {
+    "slug": "ezvahane",
+    "kelime": "Ezvahane",
+    "turkce": "Eczane",
+    "cumle": "Ezvahaneden ilaç aldım.",
+    "ses": "/audio/ezvahane.mp3"
+  },
+  {
+    "slug": "falafos",
+    "kelime": "Falafoş",
+    "turkce": "Yalama",
+    "cumle": "Falafoş olmuş ayakkabılar.",
+    "ses": "/audio/falafos.mp3"
+  },
+  {
+    "slug": "fallik",
+    "kelime": "Fallik",
+    "turkce": "Hafif meşrep, oynak kadın",
+    "cumle": "Fallik gibi dolanıp duruyor.",
+    "ses": "/audio/fallik.mp3"
+  },
+  {
+    "slug": "firindak",
+    "kelime": "Fırındak",
+    "turkce": "Sahtekar, güvenilmez adam",
+    "cumle": "O fırındağa güvenip iş yapma.",
+    "ses": "/audio/firindak.mp3"
+  },
+  {
+    "slug": "folluk",
+    "kelime": "Folluk",
+    "turkce": "Gurk yumurtası",
+    "cumle": "Folluk yumurtaları topladın mı?",
+    "ses": "/audio/folluk.mp3"
+  },
+  {
+    "slug": "gidismak",
+    "kelime": "Gıdışmak",
+    "turkce": "Kızmak",
+    "cumle": "Gene gıdışmaya başladı.",
+    "ses": "/audio/gidismak.mp3"
+  },
+  {
+    "slug": "gadasini-almak",
+    "kelime": "Gadasını almak",
+    "turkce": "Belasını almak, kurban olmak",
+    "cumle": "Gel gadasını aldığım, otur şöyle.",
+    "ses": "/audio/gadasini-almak.mp3"
+  },
+  {
+    "slug": "galan",
+    "kelime": "Galan",
+    "turkce": "Bundan sonra, artık",
+    "cumle": "Galan ben gidiyom.",
+    "ses": "/audio/galan.mp3"
+  },
+  {
+    "slug": "galle",
+    "kelime": "Galle",
+    "turkce": "Kasa, içine para konan çekmece",
+    "cumle": "Parayı galleye koydum.",
+    "ses": "/audio/galle.mp3"
+  },
+  {
+    "slug": "gandirikci",
+    "kelime": "Gandırıkçı",
+    "turkce": "Yalan söyleyip şaşırtan",
+    "cumle": "O gandırıkçıya inanma.",
+    "ses": "/audio/gandirikci.mp3"
+  },
+  {
+    "slug": "ganel",
+    "kelime": "Ganel",
+    "turkce": "Kanal",
+    "cumle": "Ganelden su çekelim.",
+    "ses": "/audio/ganel.mp3"
+  },
+  {
+    "slug": "gapi",
+    "kelime": "Gapı",
+    "turkce": "Kapı",
+    "cumle": "Gapıyı çalan oldu.",
+    "ses": "/audio/gapi.mp3"
+  },
+  {
+    "slug": "gi",
+    "kelime": "Gı",
+    "turkce": "Kız (bayanların isminden önce söylenir)",
+    "cumle": "Gı Ayşe, gel bakıyım.",
+    "ses": "/audio/gi.mp3"
+  },
+  {
+    "slug": "gillik",
+    "kelime": "Gıllik",
+    "turkce": "Küçük",
+    "cumle": "Gıllik bir ev almışlar.",
+    "ses": "/audio/gillik.mp3"
+  },
+  {
+    "slug": "gindirik",
+    "kelime": "Gindirik",
+    "turkce": "Aralık",
+    "cumle": "Kapıyı gindirik bırak.",
+    "ses": "/audio/gindirik.mp3"
+  },
+  {
+    "slug": "giprasma",
+    "kelime": "Gıpraşma",
+    "turkce": "Kımıldama",
+    "cumle": "Gıpraşma dur oturduğun yerde.",
+    "ses": "/audio/giprasma.mp3"
+  },
+  {
+    "slug": "giran",
+    "kelime": "Gıran",
+    "turkce": "Yaramaz çocuk",
+    "cumle": "Bu gıran yine ne yapmış?",
+    "ses": "/audio/giran.mp3"
+  },
+  {
+    "slug": "goynek",
+    "kelime": "Göynek",
+    "turkce": "Gömlek",
+    "cumle": "Göyneğini ütüledim.",
+    "ses": "/audio/goynek.mp3"
+  },
+  {
+    "slug": "gulle",
+    "kelime": "Gulle",
+    "turkce": "Bilye, misket",
+    "cumle": "Gulleleri kaybetmiş ağlıyor.",
+    "ses": "/audio/gulle.mp3"
+  },
+  {
+    "slug": "hayma",
+    "kelime": "Hayma",
+    "turkce": "Damlarda asma dallarının toplandığı çardak",
+    "cumle": "Haymada üzümler olmuş.",
+    "ses": "/audio/hayma.mp3"
+  },
+  {
+    "slug": "helke",
+    "kelime": "Helke",
+    "turkce": "Kova",
+    "cumle": "Helkeyi suyla doldur.",
+    "ses": "/audio/helke.mp3"
+  },
+  {
+    "slug": "hellengec",
+    "kelime": "Hellengeç",
+    "turkce": "Yengeç (ilengiç te denir)",
+    "cumle": "Hellengeç yakalamışlar.",
+    "ses": "/audio/hellengec.mp3"
+  },
+  {
+    "slug": "heye",
+    "kelime": "Heye",
+    "turkce": "Evet",
+    "cumle": "Heye, öyle oldu.",
+    "ses": "/audio/heye.mp3"
+  },
+  {
+    "slug": "hirpo",
+    "kelime": "Hırpo",
+    "turkce": "Enayi",
+    "cumle": "Hırpo gibi kandırmışlar.",
+    "ses": "/audio/hirpo.mp3"
+  },
+  {
+    "slug": "hipo",
+    "kelime": "Hipo",
+    "turkce": "Çamaşır suyu",
+    "cumle": "Hipoyla temizledim.",
+    "ses": "/audio/hipo.mp3"
+  },
+  {
+    "slug": "hossik",
+    "kelime": "Hoşşik",
+    "turkce": "Şımarık, hoppa",
+    "cumle": "Ne hoşşik kız bu böyle!",
+    "ses": "/audio/hossik.mp3"
+  },
+  {
+    "slug": "ihmak",
+    "kelime": "Ihmak",
+    "turkce": "Diz çökmek",
+    "cumle": "Ihıp oturdu köşeye.",
+    "ses": "/audio/ihmak.mp3"
+  },
+  {
+    "slug": "iriskin",
+    "kelime": "İriskin",
+    "turkce": "Sucuk",
+    "cumle": "İriskinli yumurta yapmış.",
+    "ses": "/audio/iriskin.mp3"
+  },
+  {
+    "slug": "naal-oluyon",
+    "kelime": "Naal oluyon",
+    "turkce": "Nasılsın",
+    "cumle": "Naal oluyon gardaş?",
+    "ses": "/audio/naal-oluyon.mp3"
+  },
+  {
+    "slug": "noruyon",
+    "kelime": "Nörüyon",
+    "turkce": "Ne yapıyorsun",
+    "cumle": "Nörüyon orada öyle?",
+    "ses": "/audio/noruyon.mp3"
+  },
+  {
+    "slug": "naylon",
+    "kelime": "Naylon",
+    "turkce": "Traktör römorku",
+    "cumle": "Naylonu pamukla doldurmuşlar.",
+    "ses": "/audio/naylon.mp3"
+  },
+  {
+    "slug": "nunuk",
+    "kelime": "Nünük",
+    "turkce": "Salyangoz (sülük te denir)",
+    "cumle": "Nünükler çıkmış yağmurdan sonra.",
+    "ses": "/audio/nunuk.mp3"
+  },
+  {
+    "slug": "obir",
+    "kelime": "Obir",
+    "turkce": "Diğer, öteki",
+    "cumle": "Obir tarafa bak.",
+    "ses": "/audio/obir.mp3"
+  },
+  {
+    "slug": "okenmek",
+    "kelime": "Ökenmek",
+    "turkce": "Ağız hareketiyle dalga geçmek",
+    "cumle": "Arkamdan ökenip duruyor.",
+    "ses": "/audio/okenmek.mp3"
+  },
+  {
+    "slug": "olloz",
+    "kelime": "Öllöz",
+    "turkce": "Hayatı kaymış",
+    "cumle": "Öllöz gibi dolanıyor.",
+    "ses": "/audio/olloz.mp3"
+  },
+  {
+    "slug": "pambik",
+    "kelime": "Pambık",
+    "turkce": "Pamuk",
+    "cumle": "Pambık gibi yumuşacık.",
+    "ses": "/audio/pambik.mp3"
+  },
+  {
+    "slug": "pantol",
+    "kelime": "Pantol",
+    "turkce": "Pantolon",
+    "cumle": "Pantolunu ütüle de giy.",
+    "ses": "/audio/pantol.mp3"
+  },
+  {
+    "slug": "pendir",
+    "kelime": "Pendir",
+    "turkce": "Peynir",
+    "cumle": "Pendirli pide yaptır.",
+    "ses": "/audio/pendir.mp3"
+  },
+  {
+    "slug": "peskir",
+    "kelime": "Peşkir",
+    "turkce": "Havlu, kurulama bezi",
+    "cumle": "Peşkiri getir de elimi kurulayım.",
+    "ses": "/audio/peskir.mp3"
+  },
+  {
+    "slug": "pellenpus",
+    "kelime": "Pellenpüs",
+    "turkce": "Yabani iğde",
+    "cumle": "Pellenpüs toplamaya gittik.",
+    "ses": "/audio/pellenpus.mp3"
+  },
+  {
+    "slug": "pirtmak",
+    "kelime": "Pırtmak",
+    "turkce": "Kurtulmak",
+    "cumle": "Hemen pırttı gitti.",
+    "ses": "/audio/pirtmak.mp3"
+  },
+  {
+    "slug": "piskuut",
+    "kelime": "Pisküüt",
+    "turkce": "Bisküvi",
+    "cumle": "Pisküüt almış çocuklara.",
+    "ses": "/audio/piskuut.mp3"
+  },
+  {
+    "slug": "sinikci",
+    "kelime": "Sınıkçı",
+    "turkce": "Kırık çıkık tedavi eden",
+    "cumle": "Kolunu sınıkçıya göster.",
+    "ses": "/audio/sinikci.mp3"
+  },
+  {
+    "slug": "sirt",
+    "kelime": "Sırt",
+    "turkce": "Elbise",
+    "cumle": "Sırtını değiştir de gel.",
+    "ses": "/audio/sirt.mp3"
+  },
+  {
+    "slug": "silme",
+    "kelime": "Silme",
+    "turkce": "Ağzına kadar dolu",
+    "cumle": "Silme doldurmuş bardağı.",
+    "ses": "/audio/silme.mp3"
+  },
+  {
+    "slug": "sirincitmak",
+    "kelime": "Sırıncıtmak",
+    "turkce": "Kanırtmak, üzerek bekletmek",
+    "cumle": "Adamı sırıncıtıp durma.",
+    "ses": "/audio/sirincitmak.mp3"
+  },
+  {
+    "slug": "sokum",
+    "kelime": "Sokum",
+    "turkce": "Dürüm",
+    "cumle": "İki sokum yaptır da gidelim.",
+    "ses": "/audio/sokum.mp3"
+  },
+  {
+    "slug": "soyka",
+    "kelime": "Soyka",
+    "turkce": "Yaramaz çocuk",
+    "cumle": "Bu soyka yine ne yapmış?",
+    "ses": "/audio/soyka.mp3"
+  },
+  {
+    "slug": "salgam",
+    "kelime": "Şalgam",
+    "turkce": "Şalgam bitkisinin suyundan yapılan içecek",
+    "cumle": "Kebabın yanına şalgam getir.",
+    "ses": "/audio/salgam.mp3"
+  },
+  {
+    "slug": "sirdan",
+    "kelime": "Şırdan",
+    "turkce": "Koyun midesinden yapılan yemek",
+    "cumle": "Şırdan dolması yapmış.",
+    "ses": "/audio/sirdan.mp3"
+  },
+  {
+    "slug": "taka",
+    "kelime": "Taka",
+    "turkce": "Pencere",
+    "cumle": "Takayı aç da hava gelsin.",
+    "ses": "/audio/taka.mp3"
+  },
+  {
+    "slug": "taman",
+    "kelime": "Taman",
+    "turkce": "Zaten, karşıdakinin de bildiğini hatırlatmak için",
+    "cumle": "Taman ben de onu diyecektim.",
+    "ses": "/audio/taman.mp3"
+  },
+  {
+    "slug": "teker",
+    "kelime": "Teker",
+    "turkce": "Bisiklet",
+    "cumle": "Tekeri al da çarşıya git.",
+    "ses": "/audio/teker.mp3"
+  },
+  {
+    "slug": "tombili",
+    "kelime": "Tombili",
+    "turkce": "Omuz başı",
+    "cumle": "Tombilime vurdu.",
+    "ses": "/audio/tombili.mp3"
+  },
+  {
+    "slug": "tosbaga",
+    "kelime": "Tosbağa",
+    "turkce": "Kaplumbağa",
+    "cumle": "Tosbağa gibi yavaş yavaş yürüyor.",
+    "ses": "/audio/tosbaga.mp3"
+  },
+  {
+    "slug": "tuluk",
+    "kelime": "Tuluk",
+    "turkce": "Tulum peyniri",
+    "cumle": "Tuluktan biraz peynir getir.",
+    "ses": "/audio/tuluk.mp3"
+  },
+  {
+    "slug": "tiskiyit",
+    "kelime": "Tıskıyit",
+    "turkce": "Hadi canım sen de!, Aman Allah'ım!",
+    "cumle": "Tıskıyit! İnanmıyom sana.",
+    "ses": "/audio/tiskiyit.mp3"
+  },
+  {
+    "slug": "urup",
+    "kelime": "Urup",
+    "turkce": "Çeyrek",
+    "cumle": "Bir urup ekmek al gel.",
+    "ses": "/audio/urup.mp3"
+  },
+  {
+    "slug": "utmek",
+    "kelime": "Ütmek",
+    "turkce": "Yenmek",
+    "cumle": "Hepsini ütmüş oyunda.",
+    "ses": "/audio/utmek.mp3"
+  },
+  {
+    "slug": "velespit",
+    "kelime": "Velespit",
+    "turkce": "Bisiklet",
+    "cumle": "Velespiti tamir ettirdin mi?",
+    "ses": "/audio/velespit.mp3"
+  },
+  {
+    "slug": "yazi",
+    "kelime": "Yazı",
+    "turkce": "Tarla, ova",
+    "cumle": "Yazıya gidip ekin ekeceğiz.",
+    "ses": "/audio/yazi.mp3"
+  },
+  {
+    "slug": "yeni-dunya",
+    "kelime": "Yeni dünya",
+    "turkce": "Malta eriği",
+    "cumle": "Yeni dünya ağacı meyve vermiş.",
+    "ses": "/audio/yeni-dunya.mp3"
+  },
+  {
+    "slug": "yuka",
+    "kelime": "Yuka",
+    "turkce": "Denizde sığ yer",
+    "cumle": "Yuka yerde yüzmeyi öğrendi.",
+    "ses": "/audio/yuka.mp3"
+  },
+  {
+    "slug": "yuumak",
+    "kelime": "Yuumak",
+    "turkce": "Yıkamak",
+    "cumle": "Çamaşırları yuudum.",
+    "ses": "/audio/yuumak.mp3"
+  },
+  {
+    "slug": "zaar",
+    "kelime": "Zaar",
+    "turkce": "Herhalde",
+    "cumle": "Zaar bizimkinin gönlü de oğlana düşmüşse...",
+    "ses": "/audio/zaar.mp3"
+  },
+  {
+    "slug": "zeyzik",
+    "kelime": "Zeyzik",
+    "turkce": "Ağustos böceği",
+    "cumle": "Zeyzikler ötmeye başladı.",
+    "ses": "/audio/zeyzik.mp3"
+  },
+  {
+    "slug": "zibil",
+    "kelime": "Zibil",
+    "turkce": "Çöp, kırıntı",
+    "cumle": "Zibilleri süpür.",
+    "ses": "/audio/zibil.mp3"
+  },
+  {
+    "slug": "zibil-gibi",
+    "kelime": "Zibil gibi",
+    "turkce": "Çok, gereğinden fazla miktarda",
+    "cumle": "Para var zibil gibi.",
+    "ses": "/audio/zibil-gibi.mp3"
+  },
+  {
+    "slug": "zibillik",
+    "kelime": "Zibillik",
+    "turkce": "Çöplük",
+    "cumle": "Zibilliğe atmışlar.",
+    "ses": "/audio/zibillik.mp3"
+  },
+  {
+    "slug": "zort-cekmek",
+    "kelime": "Zort çekmek",
+    "turkce": "Küçük duruma düşmek, sesli nanik",
+    "cumle": "Zort çekip gitti.",
+    "ses": "/audio/zort-cekmek.mp3"
+  },
+  {
+    "slug": "zorsunmak",
+    "kelime": "Zorsunmak",
+    "turkce": "Üşenmek",
+    "cumle": "Zorsunup durma, hadi kalk.",
+    "ses": "/audio/zorsunmak.mp3"
+  },
+  {
+    "slug": "zumzuk",
+    "kelime": "Zumzuk",
+    "turkce": "Yumruk",
+    "cumle": "Bir zumzuk vurdu, yere yıkıldı.",
+    "ses": "/audio/zumzuk.mp3"
+  },
+  {
+    "slug": "kasnamkli",
+    "kelime": "Kasnaklı",
+    "turkce": "Kamış iskeletli uçurtma",
+    "cumle": "Kasnaklı uçurtma yaptık.",
+    "ses": "/audio/kasnamkli.mp3"
+  },
+  {
+    "slug": "lastik",
+    "kelime": "Lastik",
+    "turkce": "Spor ayakkabısı",
+    "cumle": "Lastiklerini çıkar kapıda.",
+    "ses": "/audio/lastik.mp3"
+  },
+  {
+    "slug": "laismen",
+    "kelime": "Laismen",
+    "turkce": "Yan hakem",
+    "cumle": "Laismen ofsayt gösterdi.",
+    "ses": "/audio/laismen.mp3"
+  },
+  {
+    "slug": "mavra",
+    "kelime": "Mavra",
+    "turkce": "Geyik muhabbeti, su değirmeni",
+    "cumle": "Mavra yapıp duruyorlar.",
+    "ses": "/audio/mavra.mp3"
+  },
+  {
+    "slug": "melefe",
+    "kelime": "Melefe",
+    "turkce": "Astar, yüz",
+    "cumle": "Yorganın melefesi eskimiş.",
+    "ses": "/audio/melefe.mp3"
+  },
+  {
+    "slug": "mintan",
+    "kelime": "Mintan",
+    "turkce": "Gömlek",
+    "cumle": "Mintanını ütüle de giy.",
+    "ses": "/audio/mintan.mp3"
+  },
+  {
+    "slug": "mitil",
+    "kelime": "Mitil",
+    "turkce": "Yatak, yorgan eskisi",
+    "cumle": "Mitili atmış oturmuş.",
+    "ses": "/audio/mitil.mp3"
+  },
+  {
+    "slug": "mirra",
+    "kelime": "Mırra",
+    "turkce": "Özel çekilmiş acı Türk kahvesi",
+    "cumle": "Bir mırra yaptır da içek.",
+    "ses": "/audio/mirra.mp3"
+  },
+  {
+    "slug": "kapcikmak",
+    "kelime": "Kapçıklamak",
+    "turkce": "Kavramak",
+    "cumle": "Kolundan kapçıklayıp çekti.",
+    "ses": "/audio/kapcikmak.mp3"
+  },
+  {
+    "slug": "karsambach",
+    "kelime": "Karsambaç",
+    "turkce": "Rendelenmiş buz",
+    "cumle": "Sıcakta karsambaç yedik.",
+    "ses": "/audio/karsambach.mp3"
+  },
+  {
+    "slug": "katmak",
+    "kelime": "Katmak",
+    "turkce": "Koymak, bırakmak",
+    "cumle": "Yemeğe tuz katmayı unutma.",
+    "ses": "/audio/katmak.mp3"
+  },
+  {
+    "slug": "kevis-kuvus",
+    "kelime": "Keviş küvüş etmek",
+    "turkce": "Feci yenmek",
+    "cumle": "Maçta keviş küvüş ettiler rakibi.",
+    "ses": "/audio/kevis-kuvus.mp3"
+  },
+  {
+    "slug": "kele",
+    "kelime": "Kele",
+    "turkce": "Kadınların hitap ünlemi",
+    "cumle": "Kele, nereye gidiyorsun?",
+    "ses": "/audio/kele.mp3"
+  },
+  {
+    "slug": "kertis",
+    "kelime": "Kertiş",
+    "turkce": "Küçük sarı kertenkele",
+    "cumle": "Kertiş kaçtı duvardan.",
+    "ses": "/audio/kertis.mp3"
+  },
+  {
+    "slug": "kiytirk",
+    "kelime": "Kıytırık",
+    "turkce": "Değersiz, uyduruk",
+    "cumle": "Kıytırık bir iş yapmış.",
+    "ses": "/audio/kiytirk.mp3"
+  },
+  {
+    "slug": "kunnamak",
+    "kelime": "Kunnamak",
+    "turkce": "Doğurmak",
+    "cumle": "İnek kunnadı bu sabah.",
+    "ses": "/audio/kunnamak.mp3"
+  },
+  {
+    "slug": "kosga",
+    "kelime": "Kösga",
+    "turkce": "İşe yaramaz",
+    "cumle": "Kösga bir şey almış.",
+    "ses": "/audio/kosga.mp3"
+  },
+  {
+    "slug": "malafat",
+    "kelime": "Malafat",
+    "turkce": "Erkeğin cinsel organı",
+    "cumle": "Malafatını gösterip durma.",
+    "ses": "/audio/malafat.mp3"
+  },
+  {
+    "slug": "mahana",
+    "kelime": "Mahana",
+    "turkce": "Bahane",
+    "cumle": "Mahana bulup gelmedi.",
+    "ses": "/audio/mahana.mp3"
+  },
+  {
+    "slug": "cucuk",
+    "kelime": "Cücük",
+    "turkce": "Herhangi bir meyvenin, bitkinin ya da yiyeceğin en küçük yeri",
+    "cumle": "Soğanın cücüğünü çıkar.",
+    "ses": "/audio/cucuk.mp3"
+  },
+  {
+    "slug": "cindirik",
+    "kelime": "Cındırık",
+    "turkce": "Etin içindeki sinir",
+    "cumle": "Cındırıksız et istiyorum.",
+    "ses": "/audio/cindirik.mp3"
+  },
+  {
+    "slug": "ganeri",
+    "kelime": "Ganeri",
+    "turkce": "Yavaş olmak, tembel adam, mezbaha",
+    "cumle": "Ganeri gibi yürüyor.",
+    "ses": "/audio/ganeri.mp3"
+  },
+  {
+    "slug": "gellebicin",
+    "kelime": "Gellebicin",
+    "turkce": "En iri tatlı su balığı",
+    "cumle": "Gellebicin yakalamışlar.",
+    "ses": "/audio/gellebicin.mp3"
+  },
+  {
+    "slug": "gottik",
+    "kelime": "Gottik",
+    "turkce": "Küçük",
+    "cumle": "Gottik bir ev almışlar.",
+    "ses": "/audio/gottik.mp3"
+  },
+  {
+    "slug": "gillicik",
+    "kelime": "Gıllicik",
+    "turkce": "Küçücük, cılız, perişan",
+    "cumle": "Gıllicik kalmış zavallı.",
+    "ses": "/audio/gillicik.mp3"
+  },
+  {
+    "slug": "kelle",
+    "kelime": "Kelle",
+    "turkce": "Kişi",
+    "cumle": "Kaç kelle gelecek?",
+    "ses": "/audio/kelle.mp3"
+  },
+  {
+    "slug": "kopil",
+    "kelime": "Kopil",
+    "turkce": "Küçük",
+    "cumle": "Kopil bir iş yapmış.",
+    "ses": "/audio/kopil.mp3"
+  },
+  {
+    "slug": "kuncu",
+    "kelime": "Küncü",
+    "turkce": "Susam",
+    "cumle": "Küncülü çörek yapmış.",
+    "ses": "/audio/kuncu.mp3"
+  },
+  {
+    "slug": "kindirik",
+    "kelime": "Kındırık",
+    "turkce": "Aralık",
+    "cumle": "Kapıyı kındırık bırak.",
+    "ses": "/audio/kindirik.mp3"
+  },
+  {
+    "slug": "lobbus",
+    "kelime": "Löbbüş",
+    "turkce": "Büyük bilye (misket)",
+    "cumle": "Löbbüşü kaybetmiş ağlıyor.",
+    "ses": "/audio/lobbus.mp3"
+  },
+  {
+    "slug": "malamat",
+    "kelime": "Malamat",
+    "turkce": "Rezil, kepaze",
+    "cumle": "Malamat olmuş ortalıkta.",
+    "ses": "/audio/malamat.mp3"
+  },
+  {
+    "slug": "manik",
+    "kelime": "Manık",
+    "turkce": "Kedi yavrusu",
+    "cumle": "Manık peşimize takıldı.",
+    "ses": "/audio/manik.mp3"
+  },
+  {
+    "slug": "cimmek",
+    "kelime": "Çimmek",
+    "turkce": "Yüzmek",
+    "cumle": "Denizde çimmeye gittik.",
+    "ses": "/audio/cimmek.mp3"
+  },
+  {
+    "slug": "cingil",
+    "kelime": "Çingil",
+    "turkce": "Metal yoğurt kabı",
+    "cumle": "Yoğurdu çingile koy.",
+    "ses": "/audio/cingil.mp3"
+  },
+  {
+    "slug": "cul",
+    "kelime": "Çul",
+    "turkce": "Kilim, yer yaygısı",
+    "cumle": "Çulu yere ser.",
+    "ses": "/audio/cul.mp3"
+  }
+]
